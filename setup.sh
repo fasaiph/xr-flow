@@ -43,7 +43,12 @@ A install -r $APK
 
 # 4. Permissions, the accessibility service and the keys.
 A shell pm grant com.fasai.auraflow android.permission.RECORD_AUDIO
-A shell settings put secure enabled_accessibility_services com.fasai.auraflow/.FlowService
+# Add XR Flow to the enabled accessibility services, keeping any others (like TalkBack) on.
+SVC=com.fasai.auraflow/.FlowService
+ON=$(A shell settings get secure enabled_accessibility_services | tr -d '\r')
+[[ "$ON" == null || -z "$ON" ]] && ON=$SVC
+[[ ":$ON:" == *":$SVC:"* ]] || ON="$ON:$SVC"
+A shell settings put secure enabled_accessibility_services "$ON"
 A shell settings put secure accessibility_enabled 1
 sleep 2
 A shell am broadcast -a com.fasai.auraflow.SET_KEY --es key "$KEY" >/dev/null
