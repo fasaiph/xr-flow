@@ -14,10 +14,6 @@ A push-to-talk transcriber with a built-in agent. Hold both volume buttons and s
 
 The agent reads the screen, taps, types, scrolls and opens apps, and answers out loud. It asks before anything that sends, deletes or buys.
 
-Built in public as part of *Fasai Builds XR*.
-
-> **Developer project.** Setup needs a Mac and a couple of minutes on the command line. It's early and rough around the edges.
-
 ## What you need
 
 - An XREAL Aura
