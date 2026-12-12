@@ -1,0 +1,155 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "options"
+  ],
+  "properties": {
+    "options": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "parts",
+          "listen",
+          "transcribe",
+          "think",
+          "transcribe_extra",
+          "think_extra"
+        ],
+        "properties": {
+          "parts": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "kind",
+                "style",
+                "role",
+                "nums",
+                "d"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "kind": {
+                  "type": "string",
+                  "enum": [
+                    "circle",
+                    "ellipse",
+                    "line",
+                    "rect",
+                    "path"
+                  ]
+                },
+                "style": {
+                  "type": "string",
+                  "enum": [
+                    "stroke",
+                    "fill"
+                  ]
+                },
+                "role": {
+                  "type": "string",
+                  "enum": [
+                    "none",
+                    "eye",
+                    "mouth"
+                  ]
+                },
+                "nums": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "d": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "listen": {
+            "$ref": "#/$defs/motions"
+          },
+          "transcribe": {
+            "$ref": "#/$defs/motions"
+          },
+          "think": {
+            "$ref": "#/$defs/motions"
+          },
+          "transcribe_extra": {
+            "type": "string",
+            "enum": [
+              "none",
+              "pencil",
+              "dots",
+              "note",
+              "stars"
+            ]
+          },
+          "think_extra": {
+            "type": "string",
+            "enum": [
+              "none",
+              "pencil",
+              "dots",
+              "note",
+              "stars"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "motions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "part",
+          "type",
+          "amount",
+          "speed",
+          "pivot"
+        ],
+        "properties": {
+          "part": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "bob",
+              "sway",
+              "rotate",
+              "pulse",
+              "voice_open",
+              "voice_scale",
+              "look_around",
+              "spin"
+            ]
+          },
+          "amount": {
+            "type": "number"
+          },
+          "speed": {
+            "type": "number"
+          },
+          "pivot": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            }
+          }
+        }
+      }
+    }
+  }
+}

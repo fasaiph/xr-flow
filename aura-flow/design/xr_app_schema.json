@@ -1,0 +1,2 @@
+{"type":"object","additionalProperties":false,"required":["title","summary","html"],
+ "properties":{"title":{"type":"string"},"summary":{"type":"string"},"html":{"type":"string"}}}

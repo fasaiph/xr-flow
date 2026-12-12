@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- XR Flow icon "Glow lenses": glasses lit from inside by a voice glow, with a sound wave in each lens.
+     Scaled to 0.82 so the frame stays inside the adaptive-icon safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <group android:scaleX="0.82" android:scaleY="0.82" android:pivotX="54" android:pivotY="54">
+        <path android:pathData="M29,38 H37 A13,13 0 0 1 50,51 V54 A13,13 0 0 1 37,67 H29 A13,13 0 0 1 16,54 V51 A13,13 0 0 1 29,38 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="radial" android:centerX="33" android:centerY="52.5" android:gradientRadius="20.5">
+                    <item android:offset="0" android:color="#FFFFE27A" />
+                    <item android:offset="0.55" android:color="#FFFF8FB8" />
+                    <item android:offset="1" android:color="#FF7C5CFF" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <path android:pathData="M71,38 H79 A13,13 0 0 1 92,51 V54 A13,13 0 0 1 79,67 H71 A13,13 0 0 1 58,54 V51 A13,13 0 0 1 71,38 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="radial" android:centerX="75" android:centerY="52.5" android:gradientRadius="20.5">
+                    <item android:offset="0" android:color="#FFFFE27A" />
+                    <item android:offset="0.55" android:color="#FFFF8FB8" />
+                    <item android:offset="1" android:color="#FF7C5CFF" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <!-- frame -->
+        <path android:strokeColor="#FFFFFF" android:strokeWidth="3.6" android:strokeLineCap="round" android:strokeLineJoin="round"
+            android:pathData="M29,38 H37 A13,13 0 0 1 50,51 V54 A13,13 0 0 1 37,67 H29 A13,13 0 0 1 16,54 V51 A13,13 0 0 1 29,38 Z
+                M71,38 H79 A13,13 0 0 1 92,51 V54 A13,13 0 0 1 79,67 H71 A13,13 0 0 1 58,54 V51 A13,13 0 0 1 71,38 Z
+                M50,47 Q54,43 58,47" />
+        <!-- voice in the lenses -->
+        <path android:strokeColor="#FF110D26" android:strokeWidth="3.4" android:strokeLineCap="round"
+            android:pathData="M27,52.3 V52.7 M33,48 V57 M39,50 V55 M69,50 V55 M75,46 V59 M81,52.3 V52.7" />
+    </group>
+</vector>
