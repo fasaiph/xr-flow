@@ -2,7 +2,7 @@
 
 **Talk to your XREAL Aura. It types what you say, or does what you ask.**
 
-A push-to-talk transcriber with an OS-level agent. Hold both volume buttons to talk:
+A push-to-talk transcriber with a system-wide agent. Hold both volume buttons to talk:
 
 - **Typing?** Select a text field and your words are typed into it.
 - **Asking?** Start with "Hey Claude…" (or whatever you name it), and the agent
