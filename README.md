@@ -22,11 +22,11 @@ The agent reads the screen, taps, types, scrolls and opens apps, and answers out
 
 | Key | | What it's for |
 |---|---|---|
-| [OpenAI](https://platform.openai.com/api-keys) | **Required** | Live transcription |
-| [Anthropic](https://console.anthropic.com/settings/keys) | Optional | Cleans up your dictation, and runs the agent |
-| [Mem0](https://app.mem0.ai) | Optional | The agent's long-term memory |
+| [OpenAI](https://platform.openai.com/api-keys) | **Required** | Transcription |
+| [Anthropic](https://console.anthropic.com/settings/keys) | Optional | Adds dictation cleanup and the agent |
+| [Mem0](https://app.mem0.ai) | Optional | Adds long-term memory for the agent |
 
-Without an Anthropic key, dictation still works, but there's no cleanup and no agent.
+The OpenAI key alone gives you a working transcriber. The optional keys just add these extra capabilities.
 
 ## Setup
 
