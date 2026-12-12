@@ -1,8 +1,18 @@
 # XR Flow
 
-Voice dictation and a Claude agent for the **XREAL Aura** (Android XR).
+**Talk to your XREAL Aura. It types what you say, or does what you ask.**
 
-Hold both volume buttons and talk. Let go, and what you said is cleaned up and typed into whatever text box is selected. Start with **"Hey Claude, …"** and an agent does it for you instead: it reads the screen, taps, types, scrolls and opens apps, and answers out loud. It asks before anything that sends, deletes or buys.
+A push-to-talk transcriber with a built-in agent. Hold both volume buttons and speak:
+
+- **Typing?** Select a text box and your words are typed into it.
+- **Asking?** Start with "Hey Claude…" (or whatever you name it), and the agent
+  does it for you in any app, like opening YouTube or replying to a message.
+- **Smart Mode** decides for you: with no text box selected, or when what you
+  said sounds like a command, it acts instead of typing.
+
+[![Watch the XR Flow video](https://img.youtube.com/vi/1Ii_R46pIVI/hqdefault.jpg)](https://youtu.be/1Ii_R46pIVI)
+
+The agent reads the screen, taps, types, scrolls and opens apps, and answers out loud. It asks before anything that sends, deletes or buys.
 
 Built in public as part of *Fasai Builds XR*.
 
